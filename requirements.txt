@@ -1,0 +1,8 @@
+streamlit
+yt-dlp
+pytube
+moviepy
+pydub
+openai
+whisper
+ffmpeg-python

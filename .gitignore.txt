@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.wav
+*.mp3
+*.mp4
+*.webm
+*.DS_Store
+.env
+venv/
+.env.local
+.streamlit/secrets.toml
